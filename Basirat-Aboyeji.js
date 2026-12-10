@@ -1,3 +1,3 @@
-let name="Bairat"
+let myname="Bairat"
 let surname="Aboyeji"
-console.log(name)
+console.log( myname + " " + surname)
